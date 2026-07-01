@@ -1,0 +1,15 @@
+@media (max-width: 500px) {
+
+.button{
+    margin-bottom: 10px
+}
+
+}
+/* Tab */
+@media (min-width: 501px) and (max-width: 900px) {
+
+.button{
+    margin-bottom: 10px
+}
+
+}

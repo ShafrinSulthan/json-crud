@@ -1,0 +1,115 @@
+{
+  "books": [
+    {
+      "bookId": 1001,
+      "bookName": "Ponniyin Selvan",
+      "author": "Kalki",
+      "imgUrl": "https://example.com/ponniyin.jpg",
+      "category": "fiction",
+      "genre": "history, drama",
+      "price": 250,
+      "stockCount": 20,
+      "id": "kMiXhIaDHTk"
+    },
+    {
+      "bookId": 1002,
+      "bookName": "Atomic Habits",
+      "author": "James Clear",
+      "imgUrl": "https://example.com/atomic.jpg",
+      "category": "non-fiction",
+      "genre": "self-help",
+      "price": 450,
+      "stockCount": 15,
+      "id": "2A33LVPcnvs"
+    },
+    {
+      "bookId": 1003,
+      "bookName": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "imgUrl": "https://example.com/harrypotter.jpg",
+      "category": "fiction",
+      "genre": "fantasy, magic, adventure",
+      "price": 350,
+      "stockCount": 25,
+      "id": "lbDSLyW4Rf0"
+    },
+    {
+      "bookId": 1004,
+      "bookName": "The Alchemist",
+      "author": "Paulo Coelho",
+      "imgUrl": "https://example.com/alchemist.jpg",
+      "category": "fiction",
+      "genre": "philosophy, adventure",
+      "price": 300,
+      "stockCount": 18,
+      "id": "JzG_Ia1MXq0"
+    },
+    {
+      "bookId": 1005,
+      "bookName": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "imgUrl": "https://example.com/richdad.jpg",
+      "category": "non-fiction",
+      "genre": "finance, motivation",
+      "price": 4000,
+      "stockCount": 12,
+      "id": "2TxVS7cqS2U"
+    },
+    {
+      "bookId": 1006,
+      "bookName": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "imgUrl": "https://example.com/pride.jpg",
+      "category": "fiction",
+      "genre": "love, classic",
+      "price": 280,
+      "stockCount": 22,
+      "id": "YFEYz8AP8eM"
+    },
+    {
+      "bookId": 1007,
+      "bookName": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "imgUrl": "https://example.com/sapiens.jpg",
+      "category": "non-fiction",
+      "genre": "human evolution",
+      "price": 550,
+      "stockCount": 10,
+      "id": "nZuc1qfb2oo"
+    },
+    {
+      "bookId": 1008,
+      "bookName": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "imgUrl": "https://example.com/powerofnow.jpg",
+      "category": "non-fiction",
+      "genre": "mindfulness",
+      "price": 320,
+      "stockCount": 14,
+      "id": "5R4FTCJvfsc"
+    },
+    {
+      "bookId": 1009,
+      "bookName": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "imgUrl": "https://example.com/hobbit.jpg",
+      "category": "fiction",
+      "genre": "adventure",
+      "price": 380,
+      "stockCount": 17,
+      "id": "2ywBK6obpps"
+    },
+    {
+      "bookId": 1010,
+      "bookName": "Me Before You",
+      "author": "Jojo Moyes",
+      "imgUrl": "https://example.com/mebeforeyou.jpg",
+      "category": "fiction",
+      "genre": "drama, love",
+      "price": 290,
+      "stockCount": 19,
+      "id": "vjnqt0VZY7I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
